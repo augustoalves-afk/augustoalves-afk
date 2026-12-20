@@ -27,13 +27,15 @@ automação de processos.
 
 ## Principais projetos
 
-| Projeto | Descrição |
-|---|---|
-| Marcos Geodésicos UFV | Plataforma WebGIS para consulta e cadastro de marcos geodésicos. |
-| Ajustamento de Observações | Sistema computacional para ajustamento paramétrico e operações matriciais. |
-| Assistente de Topografia | Automação do processamento de levantamentos topográficos. |
-| Cálculo DOP GNSS | Análise da geometria do posicionamento por satélites. |
-| Sistema LEIA | Gerenciamento de coletas e dados científicos georreferenciados. |
+
+| Projeto | Descrição | Status |
+|---|---|---|
+| Marcos Geodésicos UFV | Plataforma WebGIS para consulta e cadastro de marcos geodésicos. | 🟢 Publicado |
+| Ajustamento de Observações | Sistema computacional para ajustamento de observações pelo método dos mínimos quadrados. | 🟡 Em desenvolvimento |
+| Assistente de Topografia | Automação do processamento de levantamentos topográficos. | 🟡 Em desenvolvimento |
+| Cálculo DOP GNSS | Análise da geometria do posicionamento por satélites. | ⚪ Projeto acadêmico |
+| Sistema LEIA | Gerenciamento de coletas e dados científicos georreferenciados. | 🔵 Protótipo funcional |
+| Automação GNSS | Automação da aquisição e processamento de dados da RBMC. | 🟡 Em desenvolvimento |
 
 ## Aplicações disponíveis
 
